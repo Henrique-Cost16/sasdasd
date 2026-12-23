@@ -1,0 +1,4 @@
+# Site demonstrativo (marca e informações fictícias): indexação bloqueada.
+# Para liberar em uma versão comercial autorizada, veja "Indexação" no README.
+User-agent: *
+Disallow: /
